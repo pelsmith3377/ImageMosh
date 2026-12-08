@@ -1,0 +1,48 @@
+{
+  "feedback_mix": 0.955,
+  "macroblock": { "enabled": false },
+  "liquid_vortex": { "enabled": false },
+  "scanline_echo": { "enabled": false },
+  "pixel_melt": { "enabled": false },
+  "hex_voronoi": { "enabled": false },
+  "droste_tunnel": { "enabled": false },
+  "singularity": { "enabled": false },
+  "mandala": { "enabled": false },
+  "ink_flow": {
+    "enabled": true,
+    "flow_strength": 0.36,
+    "curl_scale": 4.2,
+    "speed": 0.75
+  },
+  "oil_slick": { "enabled": false },
+  "liquid_chrome": { "enabled": false },
+  "topographic": { "enabled": false },
+  "neon_contour": {
+    "enabled": true,
+    "sensitivity": 2.4,
+    "glow": 1.15,
+    "hue_speed": 1.05
+  },
+  "reaction_bloom": {
+    "enabled": true,
+    "growth_rate": 0.58,
+    "threshold": 0.34,
+    "organic_scale": 1.65
+  },
+  "caustics": { "enabled": false },
+  "post": {
+    "bloom_amount": 0.72,
+    "bloom_threshold": 0.54,
+    "chromatic": 0.28,
+    "hue_shift": 0.0,
+    "hue_cycle": 0.14,
+    "saturation": 1.45,
+    "blend_mode": "Normal",
+    "blend_opacity": 0.75
+  },
+  "brush": {
+    "radius": 0.17,
+    "strength": 1.2,
+    "swirl": 1.4
+  }
+}
